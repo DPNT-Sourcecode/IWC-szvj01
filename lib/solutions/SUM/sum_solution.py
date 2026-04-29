@@ -2,4 +2,6 @@
 class SumSolution:
     
     def compute(self, x, y):
-        raise NotImplementedError()
+        """ Return the sum of two integers."""
+        return x + y
+
